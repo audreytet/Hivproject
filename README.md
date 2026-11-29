@@ -95,6 +95,7 @@ Full text in [`docs/Insights_and_Recommendations.md`](docs/Insights_and_Recommen
 ├── report/
 │   ├── HIV_Project_Presentation.pdf   # 18-slide capstone deck (submission)
 │   ├── HIV_Project_Presentation.pptx
+│   ├── HIV_Presentation.pdf           # 9-slide insight deck (+ .pptx)
 │   └── HIV_Analysis_Report.pdf        # detailed written report (+ .docx)
 ├── dashboard/
 │   └── HIV_Dashboard.pbix             # Power BI report (model, DAX, dashboard pages)
@@ -103,21 +104,10 @@ Full text in [`docs/Insights_and_Recommendations.md`](docs/Insights_and_Recommen
 │   └── HIV_Star_Schema_Model.xlsx     # cleaned fact + dimension tables
 ├── docs/
 │   ├── PowerBI_Step_by_Step_Guide.md
-│   ├── GitHub_Upload_Guide.md
 │   └── Insights_and_Recommendations.md
 ├── README.md
 └── .gitignore
 ```
-
-> The links in `index.html` expect this layout (`report/`, `data/`, `docs/`, and `hiv_dashboard.html` at the root). Keep the folders as named and the buttons will work once hosted.
-
----
-
-## 🚀 Host the site (GitHub Pages)
-
-1. Push this repo to GitHub (see [`docs/GitHub_Upload_Guide.md`](docs/GitHub_Upload_Guide.md)).
-2. Repo → **Settings → Pages** → Source: `main` branch, `/ (root)`.
-3. Your site goes live at `https://<username>.github.io/<repo-name>/`.
 
 ---
 
@@ -125,7 +115,7 @@ Full text in [`docs/Insights_and_Recommendations.md`](docs/Insights_and_Recommen
 World Health Organization (WHO) — Global HIV indicators, 2000–2024.
 
 ## 🙏 Acknowledgements
-Capstone project for **10Alytics** (Healthcare specialization).
+Capstone project for **10Alytics** (Healthcare specialization). More of my work: [audreytet.github.io](https://audreytet.github.io)
 
 ---
 *Built with Power BI · Web build self-contained (charts & dashboard embedded).*
