@@ -4,7 +4,7 @@ A data-driven public-health analysis of the global HIV epidemic from **2000 to 2
 
 > **Specialization:** Healthcare · **Business Focus:** Public Health Analysis · **Tool:** Power BI
 
-🔗 **Live project site:** open `index.html` (host on GitHub Pages) · 🎛️ **Interactive dashboard:** `hiv_dashboard.html`
+🔗 **[Live project site](https://audreytet.github.io/Hivproject/)** · 🎛️ **[Interactive dashboard](https://audreytet.github.io/Hivproject/hiv_dashboard.html)** · 📊 **[Power BI file](./dashboard/HIV_Dashboard.pbix)** (open in Power BI Desktop)
 
 ---
 
@@ -97,7 +97,7 @@ Full text in [`docs/Insights_and_Recommendations.md`](docs/Insights_and_Recommen
 │   ├── HIV_Project_Presentation.pptx
 │   └── HIV_Analysis_Report.pdf        # detailed written report (+ .docx)
 ├── dashboard/
-│   └── HIV_Dashboard.pbix             # your Power BI file
+│   └── HIV_Dashboard.pbix             # Power BI report (model, DAX, dashboard pages)
 ├── data/
 │   ├── HIV_dataset.xlsx               # raw WHO data
 │   └── HIV_Star_Schema_Model.xlsx     # cleaned fact + dimension tables
